@@ -15,6 +15,6 @@ npm run build --workspaces=false
 npm run deploy --workspaces=false
 ```
 
-Development and preview use port 10020. The `wiki-mini-apps-launchpad-docs` Worker serves `build/mini-apps/launchpad`
+Development and preview use port 10020. The `wiki-xray-mini-app-launchpad-docs` Worker serves `build/mini-apps/launchpad`
 through its exact path and wildcard route. Rspress builds with base `/mini-apps/launchpad/`; Wrangler uploads
 `build/` so requests keep that prefix. The build does not deploy.
